@@ -1,0 +1,5 @@
+{
+  "name": "Pexeso Printer",
+  "description": "Create a printable memory game (Pexeso) from your own photos. Upload your pictures, and the app will generate a ready-to-print sheet with card fronts and backs.",
+  "requestFramePermissions": []
+}
